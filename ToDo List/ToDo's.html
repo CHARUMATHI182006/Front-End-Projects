@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center id="page">
+        <h1>To Do List</h1>
+        <label>What would you like to accomplish today?</label>
+    <input id="content">
+   <button onclick="add()"><b>Add</b></button> 
+    <ul id="lists"></ul>
+</body>
+</center>
+<script>
+    var content=document.getElementById("content");
+    var lists=document.getElementById("lists");
+    function add(){
+var listitem = document.createElement("li")
+listitem.innerHTML=content.value+"<button onclick='deleteItem(event)'>Delete</button><br><br>";
+lists.append(listitem)
+
+    }
+    function deleteItem(){
+        event.target.parentElement.remove();
+    }
+</script>
+</html>
