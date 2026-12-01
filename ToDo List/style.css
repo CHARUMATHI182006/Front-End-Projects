@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    background-color: aqua;
+}
+input{
+    background-color: aliceblue;
+    padding: 5px;
+    border: black,solid,3px;
+    margin: 10px;
+}
+button{
+    background-color: rgb(237, 241, 243);
+    padding: 5px;
+}
+h1{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+label{
+    padding-bottom: 20px;
+}
