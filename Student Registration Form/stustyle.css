@@ -1,0 +1,40 @@
+*{
+    padding: 0%;
+    margin: none;
+    border: none;
+}
+
+body{
+ background-color: aliceblue;
+ margin: 0;
+}
+table
+{
+    border: 2px solid #000000;
+    box-shadow: #000000;
+}
+td, th {
+    padding: 15px;
+}
+
+button{
+    background-color: rgb(90, 57, 254);
+    padding: 5px;
+    border-top: 20px;
+    border-bottom: 20px;
+    border-radius: 5px;
+    color: white;
+    border-color:none;
+    box-shadow: none;
+    padding-left:60px;
+    padding-right: 60px;
+}
+td{
+    padding: 10px;
+}
+nav{
+    background-color: coral;
+    padding: 2px;
+    margin-bottom: 20px;
+    color: white;
+}
