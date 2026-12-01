@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="stustyle.css">
+</head>
+<body>
+    <center>
+        <nav>
+        <h1>Student Form</h1>
+        </nav>
+        <table border="1">
+            <tr >
+                <td><b><i class="fa-solid fa-user"></i> Name</b></td>
+                <td><input type="text" placeholder="Enter your name" id="name"style="padding: 5px; border-radius:2px ;"></td>
+            </tr>
+            <tr>
+                <td><b><i class="fa-solid fa-calendar"></i> Age</b></td>
+                <td><input type="number" placeholder="Enter your age" id="age" style="padding: 5px; border-radius:2px ;"></td>
+            </tr>
+            <tr>
+                <td><b><i class="fa-solid fa-users"></i> Gender</b></td>
+                <td><input type="radio" name="gender" value="Female" >Female
+                <input type="radio" name="gender" value="Male" >Male
+            <input type="radio" name="gender" value="Other" >Other</td>
+            </tr>
+            <tr>
+                <td><i class="fa-solid fa-book"></i><b> Course</b></td>
+                <td><select name="" id="course">
+                    <option value="C">C</option>
+                    <option value="C++">C++</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><b><i class="fa-solid fa-envelope"></i> Email</b></td>
+                <td><input type="email" id="email" placeholder="Enter your mail id"></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center" style="padding-top: 5px; padding-bottom: 5px;"><button onclick="save()" type="button"><b>Save</b></button></td>
+            </tr>
+        </table><br><br>
+        <table border="1" id="table">
+            <tr id="row">
+                <td><b>Name</b></td>
+                <td><b>Age</b></td>
+                <td><b>Gender</b></td>
+                <td><b>Course</b></td>
+                <td><b>Email</b></td>
+                <td><b>Action</b></td>
+            </tr>
+        </table>
+    </center>
+</body>
+<script>
+  
+    function save(){
+          var name=document.getElementById("name").value;
+    var age=document.getElementById("age").value;
+    var gender=document.querySelector('input[name="gender"]:checked').value;
+    var course=document.getElementById("course").value;
+    var email=document.getElementById("email").value;
+        var table=document.getElementById("table");
+        var row=document.createElement("tr");
+        row.innerHTML="<td>"+name+"</td>"
+        +"<td>"+age+"</td>"
+        +"<td>"+gender+"</td>"
+        +"<td>"+course+"</td>"
+        +"<td>"+email+"</td>"
+        +"<td><button onclick='Delete(event)'>Delete</button></td>";
+        table.append(row);
+    }
+    function Delete(event){
+        event.target.parentElement.parentElement.remove();
+    }
+</script>
+</html>
